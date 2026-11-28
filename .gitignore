@@ -6,3 +6,5 @@
 !Computer_Vision_and_Control/**
 !Calculations/
 !Calculations/**
+
+__pycache__/
