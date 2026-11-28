@@ -1,11 +1,12 @@
 ﻿*
+!*/
 !*.m
 !*.py
 !.gitignore
-!media/
-!Computer_Vision_and_Control/
+!README.md
+!media/**
 !Computer_Vision_and_Control/**
-!Calculations/
 !Calculations/**
 
 __pycache__/
+*.pyc
