@@ -2,6 +2,7 @@
 !*.m
 !*.py
 !.gitignore
+!media/
 !Computer_Vision_and_Control/
 !Computer_Vision_and_Control/**
 !Calculations/
