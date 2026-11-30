@@ -5,7 +5,7 @@
 !.gitignore
 !README.md
 !media/**
-!Computer_Vision_and_Control/**
+!Computer_Vision&Control/**
 !Calculations/**
 
 __pycache__/
