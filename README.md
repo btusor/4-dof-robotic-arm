@@ -13,7 +13,7 @@ A 4-axis serial arm built from Dynamixel AX-12A servos, with a stylus and a came
 | Folder | Contents |
 |---|---|
 | [`Calculations/`](Calculations) | MATLAB derivations of the robot model: DH parameters and forward kinematics, inverse kinematics, Jacobians, trajectory planning, singularity analysis, static joint torques and dynamics. |
-| [`Computer_Vision&Control/`](Computer_Vision%26Control) | Python application for the real robot: camera calibration, red-object detection, 3D localisation, inverse kinematics and servo control. **This is the main part of the project.** |
+| [`Computer_Vision&Control/`](Computer_Vision%26Control) | Python application for the real robot: camera calibration, red-object detection, 3D localisation, inverse kinematics and servo control. |
 | [`media/`](media) | Demo recordings. |
 
 ## Vision-guided touching
